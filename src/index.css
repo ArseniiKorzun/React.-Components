@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.swatch {
+  width: 120px;
+  height: 120px;
+  border: 1px solid #999;
+}
+
+.slider {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.slider input {
+  width: 200px;
+}
+
+.slider span {
+  width: 32px;
+}
