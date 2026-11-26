@@ -39,3 +39,13 @@ body {
 .slider span {
   width: 32px;
 }
+
+.error {
+  color: #c00;
+  margin: 0;
+}
+
+body[data-theme='dark'] {
+  background: #1e1e1e;
+  color: #e6e6e6;
+}
