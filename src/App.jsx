@@ -5,9 +5,17 @@ import RgbMixer from './components/RgbMixer/RgbMixer'
 import RegistrationForm from './components/RegistrationForm/RegistrationForm'
 import ThemeSelector from './components/ThemeSelector/ThemeSelector'
 import UserFilter from './components/UserFilter/UserFilter'
+import ProductInfo from './components/ProductInfo/ProductInfo'
+import GuessNumber from './components/GuessNumber/GuessNumber'
+import ColorChanger from './components/ColorChanger/ColorChanger'
+import Stopwatch from './components/Stopwatch/Stopwatch'
+import Button from './components/Button/Button'
+
+const products = ['Ноутбук', 'Смартфон', 'Планшет', 'Навушники']
 
 function App() {
   const [theme, setTheme] = useState('light')
+  const [product, setProduct] = useState(products[0])
   useEffect(() => {
     document.body.dataset.theme = theme
   }, [theme])
@@ -31,6 +39,23 @@ function App() {
 
       <h2>Реєстрація</h2>
       <RegistrationForm />
+
+      <h2>ДЗ: Класові компоненти. Задача 1 — товари</h2>
+      <div className="row">
+        {products.map((name) => (
+          <Button key={name} text={name} onClick={() => setProduct(name)} />
+        ))}
+      </div>
+      <ProductInfo name={product} />
+
+      <h2>ДЗ: Класові компоненти. Задача 2 — Вгадай число</h2>
+      <GuessNumber />
+
+      <h2>ДЗ: Функціональні компоненти. Задача 1 — Зміна кольору фону</h2>
+      <ColorChanger />
+
+      <h2>ДЗ: Функціональні компоненти. Задача 2 — Секундомір</h2>
+      <Stopwatch />
     </main>
   )
 }
